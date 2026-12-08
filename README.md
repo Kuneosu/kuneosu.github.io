@@ -1,3 +1,9 @@
+# Kuneosu의 GitHub Pages
+
+[홈](index.html)은 Jekyll의 홈 레이아웃을 사용하고, [블로그 글](_posts/)은 게시물 단위로 보관합니다. [Kalendar 안내](kalendar/index.html)와 [개인정보 처리 안내](kalendar/privacy.html)는 별도의 HTML 페이지입니다. 아래는 이 사이트의 기반인 Minimal Mistakes 테마의 원본 소개와 출처입니다.
+
+---
+
 # [Minimal Mistakes Jekyll theme](https://mmistakes.github.io/minimal-mistakes/)
 
 [![LICENSE](https://img.shields.io/badge/license-MIT-lightgrey.svg)](https://raw.githubusercontent.com/mmistakes/minimal-mistakes/master/LICENSE)
